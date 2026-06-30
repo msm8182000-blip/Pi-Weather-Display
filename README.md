@@ -1,5 +1,7 @@
 # Weather Kiosk v2
 
+![Weather Kiosk v2 — Skokie, IL with live radar, a tropical disturbance, and the NHC alert ticker](docs/screenshot.png)
+
 A full-screen weather dashboard for a Windows PC / Raspberry Pi kiosk. Search any
 city and the whole display — forecast, map, radar, alerts — recenters on it. The
 map fills the window (full-bleed) and two panels float on top as glass overlays:
