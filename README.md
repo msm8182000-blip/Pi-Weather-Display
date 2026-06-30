@@ -122,3 +122,10 @@ with **zero reprojection** — composited by Qt's `QPainter`. See
   · Alerts: **NWS / api.weather.gov**
 - UI font: **Inter Display** by Rasmus Andersson (SIL Open Font License; see
   `assets/fonts/Inter-LICENSE.txt`)
+
+## License
+
+This project's own code is released under the **MIT License** — see
+[`LICENSE`](LICENSE). Bundled third-party assets retain their own upstream
+licenses (e.g. Inter under the SIL OFL, the weather icon set under its own
+terms); the MIT license covers this project's source, not those assets.
