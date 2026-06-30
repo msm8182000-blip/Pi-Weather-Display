@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets — real API keys/tokens live here, never committed
+# (see weather_kiosk/secrets_local.example.py)
+weather_kiosk/secrets_local.py
+.env
+
+# Generated at runtime
+# basemap tile cache (re-fetched on first run)
+cache/
+# crash trace written by run.py on a startup crash
+crash_log.txt
+# persisted last-selected location + zoom (personal)
+user_settings.json
+debug_reports/
+
+# OS cruft
+.DS_Store
+Thumbs.db

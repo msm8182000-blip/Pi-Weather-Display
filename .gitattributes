@@ -1,0 +1,8 @@
+# Normalize line endings: LF in the repo, native on checkout.
+* text=auto
+
+# Binary assets — never line-ending-converted.
+*.png  binary
+*.webp binary
+*.otf  binary
+*.ico  binary

@@ -1,0 +1,10 @@
+# Weather Kiosk v2 runtime dependencies
+# Install with:  pip install -r requirements.txt
+PyQt6              # GUI + QPainter map compositing + all charts
+numpy              # image/array work (radar, basemap, overlays)
+Pillow             # PNG/WEBP tile + icon decoding
+websocket-client   # Blitzortung lightning feed
+
+# NOTE: cartopy and matplotlib are NO LONGER required. The map and every chart
+# were rewritten to native Qt / QPainter compositing (see docs/PROJECT_NOTES.md);
+# both can be uninstalled.
