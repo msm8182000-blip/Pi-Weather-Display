@@ -15,9 +15,10 @@ NHC_SYMBOL_DIR  = os.path.join(ASSET_DIR, "nhc_symbols")
 FONT_DIR        = os.path.join(ASSET_DIR, "fonts")
 DEBUG_DIR       = os.path.join(_HERE, "..", "debug_reports")
 
-# ── UI font (Apple SF Pro Display, bundled in assets/fonts) ───────────────────
-# Registered with Qt at startup; see weather_kiosk/fonts.py.
-FONT_FAMILY = "SF Pro Display"
+# ── UI font (Inter Display — SIL Open Font License, bundled in assets/fonts) ──
+# Registered with Qt at startup; see weather_kiosk/fonts.py.  Inter Display is the
+# display-optimized cut of Inter (the open analogue of SF Pro Display).
+FONT_FAMILY = "Inter Display"
 
 # ── SSL ───────────────────────────────────────────────────────────────────────
 SSL_CTX = ssl.create_default_context()

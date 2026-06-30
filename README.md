@@ -63,7 +63,7 @@ weather_kiosk/          Application package
 ├── geo.py              Web Mercator projection — the shared transform every layer uses
 ├── state.py            Thread-safe shared state + Qt signals (active location, epoch)
 ├── settings.py         Persist/restore the last location + zoom (user_settings.json)
-├── fonts.py            Registers the bundled SF Pro Display font with Qt
+├── fonts.py            Registers the bundled Inter Display font (SIL OFL) with Qt
 ├── data/               Background data feeds (one daemon thread each)
 │   ├── basemap.py      CARTO Dark Matter (or Mapbox/ESRI) -> stitched/cached basemap
 │   ├── radar.py        RainViewer tiles -> stitched/cropped radar frames
@@ -120,3 +120,5 @@ with **zero reprojection** — composited by Qt's `QPainter`. See
   (or Mapbox / Esri if selected)
 - Radar: **RainViewer** · Lightning: **Blitzortung.org** · Tropical: **NOAA/NHC**
   · Alerts: **NWS / api.weather.gov**
+- UI font: **Inter Display** by Rasmus Andersson (SIL Open Font License; see
+  `assets/fonts/Inter-LICENSE.txt`)

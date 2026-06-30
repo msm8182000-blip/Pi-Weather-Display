@@ -1,7 +1,7 @@
 """
-fonts.py — register the bundled Apple SF Pro Display font with Qt.
+fonts.py — register the bundled Inter Display font (SIL OFL) with Qt.
 
-The shipped SF Pro Display weights live in assets/fonts/.  Call install_fonts(app)
+The shipped Inter Display weights live in assets/fonts/.  Call install_fonts(app)
 once at startup — AFTER the QApplication exists but BEFORE any widgets are built —
 so every widget inherits it as the default UI font (via app.setFont()).
 """
